@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ppc Skill Factory"
+  short_description: "Help with Ppc Skill Factory tasks"
+  default_prompt: "Use $ppc-skill-factory to handle this paid advertising task."
